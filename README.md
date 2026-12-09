@@ -59,10 +59,12 @@ I'm a **Chemical Engineering student** who fell in love with building things for
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Vivek300705&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vivek300705&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=Vivek300705&theme=tokyonight&hide_border=true" alt="Streak stats" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vivek300705&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vivek300705&theme=tokyonight" alt="Profile details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vivek300705&theme=tokyonight" alt="Repos per language" />
 
 </div>
 
