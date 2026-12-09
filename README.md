@@ -61,8 +61,6 @@ I'm a **Chemical Engineering student** who fell in love with building things for
 
 <img src="https://streak-stats.demolab.com?user=Vivek300705&theme=tokyonight&hide_border=true" alt="Streak stats" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vivek300705&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vivek300705&theme=tokyonight" alt="Profile details" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vivek300705&theme=tokyonight" alt="Repos per language" />
 
