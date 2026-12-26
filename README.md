@@ -1,78 +1,130 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/film.jpg">
-  <img src="assets/film.webp" width="100%" alt="A short film. Floodlights come on over an empty badminton court. A shuttlecock rises, a racket smashes it over the net, and the lights go out. They come back on over giant letters reading Vivek Kumar Sulaniya, with Full-stack developer painted on the court.">
+  <img src="assets/film.webp" width="100%" alt="A film. A lone figure in a long coat stands on a dark ocean as the sun rises. The camera flies through a drowned city whose windows are lines of code. Three words slam down as tall as skyscrapers: Build, Break, Rebuild. Then Vivek Kumar Sulaniya rises out of the sea in giant letters, with Full-stack developer beneath.">
 </picture>
 
-I'm Vivek. I build web apps in JavaScript, Python and Java, from the screen you click to the server that answers. I play badminton the same way I debug: watch closely, move early, finish the point.
+<h1 align="center">Every world begins as an empty file.</h1>
 
-**[Play CodeArena](https://codearena.sbs)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/vivek-kumar-sulaniya-ba8204267/)** &nbsp;|&nbsp; **[Email me](mailto:vivekkumarsulaniya@gmail.com)**
+<p align="center">
+  <b>One cursor. One blinking light in the dark. Then someone decides to build.</b><br>
+  I'm <b>Vivek Kumar Sulaniya</b>, a full-stack developer. I raise whole systems from nothing: the screen you touch, the server that answers, the database that never forgets, and the machinery underneath that nobody sees until it fails. I build it so it doesn't.
+</p>
+
+<p align="center">
+  <a href="https://codearena.sbs"><b>ENTER THE ARENA</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/vivek-kumar-sulaniya-ba8204267/"><b>LINKEDIN</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="mailto:vivekkumarsulaniya@gmail.com"><b>SEND WORD</b></a>
+</p>
 
 <br>
+
+<h1 align="center">Act I: The Arena</h1>
 
 <a href="https://codearena.sbs">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/codearena.jpg">
-    <img src="assets/codearena.webp" width="100%" alt="Two giant screens face off across a court, one blue and one red, each typing a solution to the same problem while a shuttlecock flies between them. Blue is accepted first.">
+    <img src="assets/codearena.webp" width="100%" alt="CodeArena. Two enter. One wins. Two colossal screens, one blue and one red, race to solve the same problem above a dark ocean. Blue is accepted first.">
   </picture>
 </a>
 
-### [CodeArena](https://codearena.sbs): two coders, three problems, one winner
+<h3 align="center">Two coders. Three problems. The clock is already running.</h3>
 
-Real-time 1v1 coding duels with live scoring and ELO ratings. Submissions run in locked-down Docker containers in seven languages, and verdicts arrive over WebSockets the moment they're ready.
+Most coding practice is lonely. **[CodeArena](https://codearena.sbs)** turns it into combat. You challenge a rival, the doors close, and the same three problems fall in front of you both: one easy, one medium, one hard. Every solve lands on the scoreboard live. Every wrong answer costs you. Jam your opponent's editor, call for a hint, and walk out with your rating higher or in ruins.
 
-React, Node.js, MongoDB, Redis, BullMQ, Socket.io, Docker. **[Play it](https://codearena.sbs)** or **[read the code](https://github.com/Vivek300705/CodeArena)**.
+Beneath the spectacle is a serious machine. Every submission is sealed inside its own locked-down container, judged, and its verdict fired back to both players in real time.
+
+| The machinery | What it does |
+| :--- | :--- |
+| **The judge** | Runs C, C++, Java, Python, Node.js, Go and Rust in isolated Docker containers |
+| **The queue** | BullMQ and Redis line up every submission |
+| **The live wire** | Socket.io carries scores and verdicts the moment they land |
+| **The ladder** | ELO ratings and a global leaderboard on Redis sorted sets |
+| **The stage** | React 19, Three.js and the Monaco editor |
+
+<p align="center"><a href="https://codearena.sbs"><b>FIGHT A DUEL</b></a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/Vivek300705/CodeArena"><b>SEE HOW IT WAS FORGED</b></a></p>
 
 <br>
+
+<h1 align="center">Act II: The Gates</h1>
 
 <a href="https://github.com/Vivek300705/scoreme">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/flowguard.jpg">
-    <img src="assets/flowguard.webp" width="100%" alt="A shuttlecock flies through a row of gates on the court. Each amber gate turns green as it passes.">
+    <img src="assets/flowguard.webp" width="100%" alt="FlowGuard. Every decision leaves proof. A point of light flies through a line of colossal gates on the ocean, turning each from amber to green.">
   </picture>
 </a>
 
-### [FlowGuard](https://github.com/Vivek300705/scoreme): every decision can explain itself
+<h3 align="center">Someone's loan was refused. Somebody will ask why.</h3>
 
-A workflow engine for decisions like loan approvals. Rules live in versioned config, so policy changes need no code. Duplicate requests are caught, failed calls retry safely, and every outcome records the exact rule and value behind it.
+**[FlowGuard](https://github.com/Vivek300705/scoreme)** is the engine that can always answer. Every request walks through a line of gates, and at each one the rule, the threshold and the exact value it saw are written down and never erased. No mystery. No shrugging. No "the system said so."
 
-Node.js, Express, PostgreSQL, Prisma, React, Docker. **[Read the code](https://github.com/Vivek300705/scoreme)**.
+Then the storm comes, because it always does. Networks drop. Services vanish. The same request arrives twice. FlowGuard catches the duplicate, waits, tries again, and knows the difference between a *no* and a *not yet*.
+
+| The machinery | What it does |
+| :--- | :--- |
+| **Living rules** | Workflows are versioned configuration, so policy changes without touching code |
+| **One truth** | Idempotency keys and SHA-256 hashing stop the same request counting twice |
+| **Patience** | Retries with jittered exponential backoff when an outside service fails |
+| **Memory** | An append-only audit trail in PostgreSQL |
+| **The bridge** | A React console with timelines, review queues and chaos controls |
+
+<p align="center"><a href="https://github.com/Vivek300705/scoreme"><b>WALK THROUGH THE GATES</b></a></p>
 
 <br>
+
+<h1 align="center">Act III: The Archive</h1>
 
 <a href="https://github.com/Vivek300705/document-intelligence-platform">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/documents.jpg">
-    <img src="assets/documents.webp" width="100%" alt="A spotlight sweeps across a row of giant pages standing on the court and catches one highlighted passage.">
+    <img src="assets/documents.webp" width="100%" alt="Document Intelligence. Ask, and it finds the page. Light sweeps across seven colossal pages above the ocean, one with a highlighted passage.">
   </picture>
 </a>
 
-### [Document Intelligence](https://github.com/Vivek300705/document-intelligence-platform): ask a file, get the page number
+<h3 align="center">The answer exists. It is on one page, in one file, and nobody remembers which.</h3>
 
-Upload PDFs, Word files or text and ask questions in plain English. Answers come back with page citations, and the names, dates and amounts are pulled out as structured data.
+**[Document Intelligence](https://github.com/Vivek300705/document-intelligence-platform)** goes into the dark and brings it back. Hand it your contracts, reports, invoices and resumes. Ask in plain English. It searches by meaning, not by keyword, and returns with the answer and the page it came from, so you never have to take its word for it.
 
-Python, FastAPI, ChromaDB, sentence-transformers, Streamlit. **[Read the code](https://github.com/Vivek300705/document-intelligence-platform)**.
+| The machinery | What it does |
+| :--- | :--- |
+| **The reader** | Takes in PDF, Word and text files |
+| **The memory** | sentence-transformers embeddings held in ChromaDB |
+| **The voice** | Answers grounded in your files, with page citations |
+| **The eye** | Pulls out names, dates and amounts, and sorts documents by type |
+| **The doors** | A FastAPI service and a Streamlit app |
+
+<p align="center"><a href="https://github.com/Vivek300705/document-intelligence-platform"><b>OPEN THE ARCHIVE</b></a></p>
 
 <br>
 
-<a href="https://github.com/Vivek300705?tab=repositories">
-  <img src="assets/credits.svg" width="100%" alt="Film-style end credits scrolling through 83 repositories: Node.js and Python API clients, local sandboxes and integrations.">
+<h1 align="center">The Arsenal</h1>
+
+<p align="center"><b>What I carry into every build.</b></p>
+
+| The layer | Weapons of choice |
+| :--- | :--- |
+| **What you see** | React, Next.js, Tailwind CSS, Three.js, HTML, CSS, JavaScript |
+| **What answers** | Node.js, Express, Java, Spring Boot, Python, FastAPI |
+| **What remembers** | MongoDB, PostgreSQL, Redis, ChromaDB |
+| **What holds the line** | Docker, Nginx, JWT, bcrypt, GitHub Actions |
+
+<br>
+
+<h1 align="center">Behind the Machine</h1>
+
+I came to software with a chemical engineer's mind. I look at a system and see flow, pressure, and the one valve that will fail first. Badminton taught me the rest: read the shot early, move before you're ready, and never give up a point that isn't over. And when the screens go dark I pick up a camera, because light is worth chasing too.
+
+> **Build it. Break it. Rebuild it until it stands.**
+
+<br>
+
+<a href="mailto:vivekkumarsulaniya@gmail.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/build.jpg">
+    <img src="assets/build.webp" width="100%" alt="Let's build something they will remember. The words stand as tall as towers in front of a rising sun, with one small figure facing them.">
+  </picture>
 </a>
 
-### The cast: 83 API clients, sandboxes and integrations
+<h3 align="center">You have the idea that won't leave you alone. I have an empty file.</h3>
 
-I read a company's public API docs, then build the piece its developers are missing. All are unofficial samples, not affiliated with the companies they're named after. **[Browse them all](https://github.com/Vivek300705?tab=repositories)**.
-
-<br>
-
-### Equipment
-
-| Area | Tools |
-| :--- | :--- |
-| **Front end** | React, Next.js, Tailwind CSS, Three.js |
-| **Back end** | Node.js, Express, Java with Spring Boot, Python with FastAPI |
-| **Data** | MongoDB, PostgreSQL, Redis, ChromaDB |
-| **Shipping** | Docker, Nginx, GitHub Actions, Postman |
-
-### Your serve
-
-Need an API client, an integration or a full web app? **[Email me](mailto:vivekkumarsulaniya@gmail.com)** with what you're building. Away from the keyboard you'll find me on a badminton court or behind a camera.
+<p align="center"><a href="mailto:vivekkumarsulaniya@gmail.com"><b>LET'S BEGIN</b></a></p>
