@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Vivek+Kumar+Sulaniya+%F0%9F%91%8B;Full-Stack+Developer+in+the+making;MERN+%7C+Java+Spring+Boot;Chemical+Engineering+Student+%2B+Code+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Vivek+Kumar+Sulaniya+%F0%9F%91%8B;Full-Stack+Developer+in+the+making;MERN+%7C+Java+Spring+Boot;Code+Enthusiast" alt="Typing SVG" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Vivek300705&label=Profile%20Views&color=2f81f7&style=flat-square" alt="Profile views" />
@@ -15,10 +15,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Chemical Engineering student** who fell in love with building things for the web. I enjoy turning ideas into clean, fast, user-friendly full-stack applications, and I learn best by shipping real projects.
+I love building things for the web. I enjoy turning ideas into clean, fast, user-friendly full-stack applications, and I learn best by shipping real projects.
 
 - 🔭 **Currently building:** a Weather App with React and modern web tooling
-- 🎓 **Studying:** Chemical Engineering, with a growing focus on full-stack development
 - 🌱 **Learning next:** deeper Spring Boot, system design, and deployment workflows
 - 🤝 **Looking to collaborate on:** MERN stack or Java Spring Boot projects
 - 💬 **Ask me about:** React, REST APIs, JWT auth, or how to balance engineering and code
@@ -75,7 +74,7 @@ I'm open to teaming up on:
 - ✅ **MERN stack** apps (MongoDB, Express, React, Node.js)
 - ✅ **Java Spring Boot** backends with React frontends
 - ✅ Open-source contributions and **good first issues**
-- ✅ Hackathons and student-built projects
+- ✅ Hackathons
 
 **Got an idea?** Open an issue or a discussion on any of my repos, or message me directly. ⭐ If something here helps you, a star means a lot!
 
