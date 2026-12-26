@@ -1,107 +1,78 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/film.jpg">
+  <img src="assets/film.webp" width="100%" alt="A short film. Floodlights come on over an empty badminton court. A shuttlecock rises, a racket smashes it over the net, and the lights go out. They come back on over giant letters reading Vivek Kumar Sulaniya, with Full-stack developer painted on the court.">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Vivek+Kumar+Sulaniya+%F0%9F%91%8B;Full-Stack+Developer;MERN+%7C+Java+Spring+Boot;Code+Enthusiast" alt="Typing SVG" />
+I'm Vivek. I build web apps in JavaScript, Python and Java, from the screen you click to the server that answers. I play badminton the same way I debug: watch closely, move early, finish the point.
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Vivek300705&label=Profile%20Views&color=2f81f7&style=flat-square" alt="Profile views" />
-  <a href="https://github.com/Vivek300705?tab=followers"><img src="https://img.shields.io/github/followers/Vivek300705?label=Followers&style=flat-square&logo=github" alt="Followers" /></a>
-  <a href="https://www.linkedin.com/in/vivek-kumar-sulaniya-ba8204267/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:vivekkumarsulaniya@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+**[Play CodeArena](https://codearena.sbs)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/vivek-kumar-sulaniya-ba8204267/)** &nbsp;|&nbsp; **[Email me](mailto:vivekkumarsulaniya@gmail.com)**
 
-</div>
+<br>
 
----
+<a href="https://codearena.sbs">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/codearena.jpg">
+    <img src="assets/codearena.webp" width="100%" alt="Two giant screens face off across a court, one blue and one red, each typing a solution to the same problem while a shuttlecock flies between them. Blue is accepted first.">
+  </picture>
+</a>
 
-## 👨‍💻 About Me
+### [CodeArena](https://codearena.sbs): two coders, three problems, one winner
 
-I love building things for the web. I enjoy turning ideas into clean, fast, user-friendly full-stack applications, and I learn best by shipping real projects.
+Real-time 1v1 coding duels with live scoring and ELO ratings. Submissions run in locked-down Docker containers in seven languages, and verdicts arrive over WebSockets the moment they're ready.
 
-- 🔭 **Currently building:** a Weather App with React and modern web tooling
-- 🌱 **Learning next:** deeper Spring Boot, system design, and deployment workflows
-- 🤝 **Looking to collaborate on:** MERN stack or Java Spring Boot projects
-- 💬 **Ask me about:** React, REST APIs, JWT auth, or how to balance engineering and code
-- ⚡ **Fun fact:** I debug on the badminton court as much as on the keyboard 🏸
+React, Node.js, MongoDB, Redis, BullMQ, Socket.io, Docker. **[Play it](https://codearena.sbs)** or **[read the code](https://github.com/Vivek300705/CodeArena)**.
 
----
+<br>
 
-## 🛠️ Tech Stack
+<a href="https://github.com/Vivek300705/scoreme">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/flowguard.jpg">
+    <img src="assets/flowguard.webp" width="100%" alt="A shuttlecock flies through a row of gates on the court. Each amber gate turns green as it passes.">
+  </picture>
+</a>
 
-<div align="center">
+### [FlowGuard](https://github.com/Vivek300705/scoreme): every decision can explain itself
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,mongodb,java,spring,git,github,vscode,postman&perline=7" alt="Tech stack" />
+A workflow engine for decisions like loan approvals. Rules live in versioned config, so policy changes need no code. Duplicate requests are caught, failed calls retry safely, and every outcome records the exact rule and value behind it.
 
-</div>
+Node.js, Express, PostgreSQL, Prisma, React, Docker. **[Read the code](https://github.com/Vivek300705/scoreme)**.
+
+<br>
+
+<a href="https://github.com/Vivek300705/document-intelligence-platform">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/documents.jpg">
+    <img src="assets/documents.webp" width="100%" alt="A spotlight sweeps across a row of giant pages standing on the court and catches one highlighted passage.">
+  </picture>
+</a>
+
+### [Document Intelligence](https://github.com/Vivek300705/document-intelligence-platform): ask a file, get the page number
+
+Upload PDFs, Word files or text and ask questions in plain English. Answers come back with page citations, and the names, dates and amounts are pulled out as structured data.
+
+Python, FastAPI, ChromaDB, sentence-transformers, Streamlit. **[Read the code](https://github.com/Vivek300705/document-intelligence-platform)**.
+
+<br>
+
+<a href="https://github.com/Vivek300705?tab=repositories">
+  <img src="assets/credits.svg" width="100%" alt="Film-style end credits scrolling through 83 repositories: Node.js and Python API clients, local sandboxes and integrations.">
+</a>
+
+### The cast: 83 API clients, sandboxes and integrations
+
+I read a company's public API docs, then build the piece its developers are missing. All are unofficial samples, not affiliated with the companies they're named after. **[Browse them all](https://github.com/Vivek300705?tab=repositories)**.
+
+<br>
+
+### Equipment
 
 | Area | Tools |
 | :--- | :--- |
-| 🎨 **Frontend** | React, Next.js, HTML, CSS, JavaScript |
-| ⚙️ **Backend** | Node.js, Express, Spring Boot |
-| 🗄️ **Database** | MongoDB |
-| 🔐 **Auth & APIs** | REST APIs, JWT Authentication, Bcrypt, Axios |
+| **Front end** | React, Next.js, Tailwind CSS, Three.js |
+| **Back end** | Node.js, Express, Java with Spring Boot, Python with FastAPI |
+| **Data** | MongoDB, PostgreSQL, Redis, ChromaDB |
+| **Shipping** | Docker, Nginx, GitHub Actions, Postman |
 
----
+### Your serve
 
-## 🚀 Featured Projects
-
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| ⚔️ **[Code Arena](https://codearena.sbs)** ([code](https://github.com/Vivek300705/CodeArena)) | A live competitive coding platform with 1v1 duels, a leaderboard and a judge that runs submitted code | React, Node.js, MongoDB, Redis, Socket.io, Docker |
-| 🏫 **Smart Campus Connect** | A campus platform with a Java backend and a React frontend | Java, Spring Boot, React |
-| 🌦️ **Weather App** *(in progress)* | A responsive weather app consuming live API data | React, Axios |
-| 🍴 **Restaurant Webpage** | A restaurant-themed site with a static menu and working cart | HTML, CSS, JavaScript |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Vivek300705&theme=tokyonight&hide_border=true" alt="Streak stats" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vivek300705&theme=tokyonight" alt="Profile details" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vivek300705&theme=tokyonight" alt="Repos per language" />
-
-</div>
-
----
-
-## 🤝 Let's Collaborate
-
-I'm open to teaming up on:
-
-- ✅ **MERN stack** apps (MongoDB, Express, React, Node.js)
-- ✅ **Java Spring Boot** backends with React frontends
-- ✅ Open-source contributions and **good first issues**
-- ✅ Hackathons
-
-**Got an idea?** Open an issue or a discussion on any of my repos, or message me directly. ⭐ If something here helps you, a star means a lot!
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/vivek-kumar-sulaniya-ba8204267/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:vivekkumarsulaniya@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://github.com/Vivek300705"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-</div>
-
----
-
-## 🎯 Beyond the Code
-
-- 🏸 **Badminton player**: it keeps me active, focused, and competitive
-- 📸 **Photographer**: I love capturing the world through a lens
-- 🧪 **Chemical Engineering mindset**: I bring a process-and-optimization approach to software
-- 🛠️ **Tinkerer**: always experimenting with new tech stacks
-
-<div align="center">
-
-### ✨ *"Make it work, make it right, make it fast."* ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
-
-</div>
+Need an API client, an integration or a full web app? **[Email me](mailto:vivekkumarsulaniya@gmail.com)** with what you're building. Away from the keyboard you'll find me on a badminton court or behind a camera.
