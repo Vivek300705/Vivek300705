@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Vivek+Kumar+Sulaniya+%F0%9F%91%8B;Full-Stack+Developer+in+the+making;MERN+%7C+Java+Spring+Boot;Code+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Vivek+Kumar+Sulaniya+%F0%9F%91%8B;Full-Stack+Developer;MERN+%7C+Java+Spring+Boot;Code+Enthusiast" alt="Typing SVG" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Vivek300705&label=Profile%20Views&color=2f81f7&style=flat-square" alt="Profile views" />
@@ -46,11 +46,10 @@ I love building things for the web. I enjoy turning ideas into clean, fast, user
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
+| ⚔️ **[Code Arena](https://codearena.sbs)** ([code](https://github.com/Vivek300705/CodeArena)) | A live competitive coding platform with 1v1 duels, a leaderboard and a judge that runs submitted code | React, Node.js, MongoDB, Redis, Socket.io, Docker |
 | 🏫 **Smart Campus Connect** | A campus platform with a Java backend and a React frontend | Java, Spring Boot, React |
 | 🌦️ **Weather App** *(in progress)* | A responsive weather app consuming live API data | React, Axios |
 | 🍴 **Restaurant Webpage** | A restaurant-themed site with a static menu and working cart | HTML, CSS, JavaScript |
-
-> 💡 **Tip:** Pin your best 4–6 repositories on your profile, and give each one a clear README, screenshots, and a live demo link.
 
 ---
 
